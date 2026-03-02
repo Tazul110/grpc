@@ -1,0 +1,2 @@
+obj\Debug\net8.0\Protos/Leave.cs \
+obj\Debug\net8.0\Protos/LeaveGrpc.cs: Protos/leave.proto

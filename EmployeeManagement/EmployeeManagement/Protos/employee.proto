@@ -1,0 +1,17 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "Shared.Protos";
+
+service EmployeeProtoService {
+  rpc GetEmployeeById (GetEmployeeRequest) returns (EmployeeResponse);
+}
+
+message GetEmployeeRequest {
+  int32 id = 1;
+}
+
+message EmployeeResponse {
+  int32 id = 1;
+  string name = 2;
+  string department = 3;
+}

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "sWIOjZkifjA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Tazul Islam\\.nuget\\packages\\google.protobuf\\3.25.1\\google.protobuf.3.25.1.nupkg.sha512",
+    "C:\\Users\\Tazul Islam\\.nuget\\packages\\grpc.core.api\\2.60.0\\grpc.core.api.2.60.0.nupkg.sha512",
+    "C:\\Users\\Tazul Islam\\.nuget\\packages\\grpc.net.client\\2.60.0\\grpc.net.client.2.60.0.nupkg.sha512",
+    "C:\\Users\\Tazul Islam\\.nuget\\packages\\grpc.net.common\\2.60.0\\grpc.net.common.2.60.0.nupkg.sha512",
+    "C:\\Users\\Tazul Islam\\.nuget\\packages\\grpc.tools\\2.62.0\\grpc.tools.2.62.0.nupkg.sha512",
+    "C:\\Users\\Tazul Islam\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\6.0.0\\microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

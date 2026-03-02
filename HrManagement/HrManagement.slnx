@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HrManagement.Application/HrManagement.Application.csproj" />
+  <Project Path="HrManagement.Domain/HrManagement.Domain.csproj" />
+  <Project Path="HrManagement.Infrastructure/HrManagement.Infrastructure.csproj" />
+  <Project Path="HrManagement/HrManagement.csproj" />
+</Solution>
