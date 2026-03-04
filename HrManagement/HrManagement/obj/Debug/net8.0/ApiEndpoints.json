@@ -48,6 +48,32 @@
   },
   {
     "ContainingType": "HrManagement.Controllers.LeaveController",
+    "Method": "GetAllEmployees",
+    "RelativePath": "api/Leave/all-employees",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HrManagement.Controllers.LeaveController",
+    "Method": "CreateEmployeesBulk",
+    "RelativePath": "api/Leave/create-employees-bulk",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employees",
+        "Type": "System.Collections.Generic.List\u00601[[HrManagement.Application.Interfaces.EmployeeDto, HrManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HrManagement.Controllers.LeaveController",
     "Method": "leavebyidAsync",
     "RelativePath": "api/Leave/leavebyid/{id}",
     "HttpMethod": "GET",

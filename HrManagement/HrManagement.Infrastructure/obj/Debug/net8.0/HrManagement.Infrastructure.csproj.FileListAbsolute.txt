@@ -15,3 +15,21 @@ C:\Users\Tazul Islam\Desktop\New folder (2)\HrManagement\HrManagement.Infrastruc
 C:\Users\Tazul Islam\Desktop\New folder (2)\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\refint\HrManagement.Infrastructure.dll
 C:\Users\Tazul Islam\Desktop\New folder (2)\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\HrManagement.Infrastructure.pdb
 C:\Users\Tazul Islam\Desktop\New folder (2)\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\ref\HrManagement.Infrastructure.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\bin\Debug\net8.0\HrManagement.Infrastructure.deps.json
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\bin\Debug\net8.0\HrManagement.Infrastructure.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\bin\Debug\net8.0\HrManagement.Infrastructure.pdb
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\bin\Debug\net8.0\HrManagement.Application.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\bin\Debug\net8.0\HrManagement.Domain.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\bin\Debug\net8.0\HrManagement.Application.pdb
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\bin\Debug\net8.0\HrManagement.Domain.pdb
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\HrManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\HrManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\HrManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\HrManagement.Infrastructure.AssemblyInfo.cs
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\HrManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\HrManagement.Infrastructure.sourcelink.json
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\HrManage.067FE05E.Up2Date
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\HrManagement.Infrastructure.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\refint\HrManagement.Infrastructure.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\HrManagement.Infrastructure.pdb
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Infrastructure\obj\Debug\net8.0\ref\HrManagement.Infrastructure.dll

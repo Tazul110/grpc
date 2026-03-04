@@ -1,53 +1,49 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\",
+  "WorkspaceRootPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement.infrastructure\\externalservices\\leavegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|solutionrelative:employeemanagement.infrastructure\\externalservices\\leavegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|solutionrelative:employeemanagement\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|solutionrelative:employeemanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement\\employeemanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|solutionrelative:employeemanagement\\employeemanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement.infrastructure\\employeemanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|solutionrelative:employeemanagement.infrastructure\\employeemanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement.infrastructure\\protos\\leave.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|solutionrelative:employeemanagement.infrastructure\\protos\\leave.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C42DB41C-E1CA-0F3F-4AF3-5A7981AD975A}|EmployeeManagement.Api\\EmployeeManagement.Application.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement.api\\interfaces\\ileavegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C42DB41C-E1CA-0F3F-4AF3-5A7981AD975A}|EmployeeManagement.Api\\EmployeeManagement.Application.csproj|solutionrelative:employeemanagement.api\\interfaces\\ileavegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement\\protos\\leave.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|solutionrelative:employeemanagement\\protos\\leave.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement\\grpcservices\\employeegrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement\\grpcservices\\employeegrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|solutionrelative:employeemanagement\\grpcservices\\employeegrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement.infrastructure\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|solutionrelative:employeemanagement.infrastructure\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement\\protos\\employee.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|solutionrelative:employeemanagement\\protos\\employee.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C42DB41C-E1CA-0F3F-4AF3-5A7981AD975A}|EmployeeManagement.Api\\EmployeeManagement.Application.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement.api\\interfaces\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement.infrastructure\\externalservices\\leavegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|solutionrelative:employeemanagement.infrastructure\\externalservices\\leavegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|solutionrelative:employeemanagement\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|solutionrelative:employeemanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement\\employeemanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C85F2F4-0E6F-A1A4-74A6-57D8CB2D82FB}|EmployeeManagement\\EmployeeManagement.Api.csproj|solutionrelative:employeemanagement\\employeemanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement.infrastructure\\employeemanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|solutionrelative:employeemanagement.infrastructure\\employeemanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement.infrastructure\\protos\\leave.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{AA5676D4-F2C5-6AC5-4C90-9ED9A24D8D3B}|EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj|solutionrelative:employeemanagement.infrastructure\\protos\\leave.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C42DB41C-E1CA-0F3F-4AF3-5A7981AD975A}|EmployeeManagement.Api\\EmployeeManagement.Application.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement.api\\interfaces\\ileavegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C42DB41C-E1CA-0F3F-4AF3-5A7981AD975A}|EmployeeManagement.Api\\EmployeeManagement.Application.csproj|solutionrelative:employeemanagement.api\\interfaces\\ileavegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C42DB41C-E1CA-0F3F-4AF3-5A7981AD975A}|EmployeeManagement.Api\\EmployeeManagement.Application.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement.api\\interfaces\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C42DB41C-E1CA-0F3F-4AF3-5A7981AD975A}|EmployeeManagement.Api\\EmployeeManagement.Application.csproj|solutionrelative:employeemanagement.api\\interfaces\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{106BAD29-3BCF-9EAC-2A4B-F24681C06806}|EmployeeManagement.Domain\\EmployeeManagement.Domain.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\employeemanagement\\employeemanagement.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{106BAD29-3BCF-9EAC-2A4B-F24681C06806}|EmployeeManagement.Domain\\EmployeeManagement.Domain.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\employeemanagement\\employeemanagement.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{106BAD29-3BCF-9EAC-2A4B-F24681C06806}|EmployeeManagement.Domain\\EmployeeManagement.Domain.csproj|solutionrelative:employeemanagement.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -58,84 +54,147 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 13,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "employee.proto",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\Protos\\employee.proto",
+              "RelativeDocumentMoniker": "EmployeeManagement\\Protos\\employee.proto",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\Protos\\employee.proto",
+              "RelativeToolTip": "EmployeeManagement\\Protos\\employee.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-03-04T04:37:41.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeManagement\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAswDkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:37:22.846Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "EmployeeGrpcService.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\GrpcServices\\EmployeeGrpcService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement\\GrpcServices\\EmployeeGrpcService.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\GrpcServices\\EmployeeGrpcService.cs",
+              "RelativeToolTip": "EmployeeManagement\\GrpcServices\\EmployeeGrpcService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T13:12:35.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "LeaveGrpcClient.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Infrastructure\\ExternalServices\\LeaveGrpcClient.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Infrastructure\\ExternalServices\\LeaveGrpcClient.cs",
               "RelativeDocumentMoniker": "EmployeeManagement.Infrastructure\\ExternalServices\\LeaveGrpcClient.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Infrastructure\\ExternalServices\\LeaveGrpcClient.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Infrastructure\\ExternalServices\\LeaveGrpcClient.cs",
               "RelativeToolTip": "EmployeeManagement.Infrastructure\\ExternalServices\\LeaveGrpcClient.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAADwvxwAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-02T15:15:28.753Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "EmployeeManagement.Api.csproj",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.Api.csproj",
-              "RelativeDocumentMoniker": "EmployeeManagement\\EmployeeManagement.Api.csproj",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.Api.csproj",
-              "RelativeToolTip": "EmployeeManagement\\EmployeeManagement.Api.csproj",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAjwBYAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-02T13:11:05.058Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\Program.cs",
               "RelativeDocumentMoniker": "EmployeeManagement\\Program.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\Program.cs",
               "RelativeToolTip": "EmployeeManagement\\Program.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAUwAoAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T12:38:42.198Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EmployeeController.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\Controllers\\EmployeeController.cs",
-              "RelativeDocumentMoniker": "EmployeeManagement\\Controllers\\EmployeeController.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\Controllers\\EmployeeController.cs",
-              "RelativeToolTip": "EmployeeManagement\\Controllers\\EmployeeController.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAtwDcAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T12:37:22.846Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "EmployeeManagement.Infrastructure.csproj",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj",
-              "RelativeDocumentMoniker": "EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj",
-              "RelativeToolTip": "EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj",
-              "ViewState": "AgIAABcAAAAAAAAAAABBwAUAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-02T15:20:23.554Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-02T12:38:42.198Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "EmployeeManagement.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.Api.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagement\\EmployeeManagement.Api.csproj",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.Api.csproj",
+              "RelativeToolTip": "EmployeeManagement\\EmployeeManagement.Api.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAjwBYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T13:11:05.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeManagement.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj",
+              "RelativeToolTip": "EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj",
+              "ViewState": "AgIAABcAAAAAAAAAAABBwAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T15:20:23.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "leave.proto",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Infrastructure\\Protos\\leave.proto",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Infrastructure\\Protos\\leave.proto",
               "RelativeDocumentMoniker": "EmployeeManagement.Infrastructure\\Protos\\leave.proto",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Infrastructure\\Protos\\leave.proto",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Infrastructure\\Protos\\leave.proto",
               "RelativeToolTip": "EmployeeManagement.Infrastructure\\Protos\\leave.proto",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
@@ -143,11 +202,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "ILeaveGrpcClient.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Api\\Interfaces\\ILeaveGrpcClient.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Api\\Interfaces\\ILeaveGrpcClient.cs",
               "RelativeDocumentMoniker": "EmployeeManagement.Api\\Interfaces\\ILeaveGrpcClient.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Api\\Interfaces\\ILeaveGrpcClient.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Api\\Interfaces\\ILeaveGrpcClient.cs",
               "RelativeToolTip": "EmployeeManagement.Api\\Interfaces\\ILeaveGrpcClient.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -155,47 +214,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "leave.proto",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\Protos\\leave.proto",
-              "RelativeDocumentMoniker": "EmployeeManagement\\Protos\\leave.proto",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\Protos\\leave.proto",
-              "RelativeToolTip": "EmployeeManagement\\Protos\\leave.proto",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
-              "WhenOpened": "2026-03-02T15:04:23.736Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "EmployeeGrpcService.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\GrpcServices\\EmployeeGrpcService.cs",
-              "RelativeDocumentMoniker": "EmployeeManagement\\GrpcServices\\EmployeeGrpcService.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\GrpcServices\\EmployeeGrpcService.cs",
-              "RelativeToolTip": "EmployeeManagement\\GrpcServices\\EmployeeGrpcService.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwBQAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T13:12:35.658Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "EmployeeRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Infrastructure\\Repositories\\EmployeeRepository.cs",
-              "RelativeDocumentMoniker": "EmployeeManagement.Infrastructure\\Repositories\\EmployeeRepository.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Infrastructure\\Repositories\\EmployeeRepository.cs",
-              "RelativeToolTip": "EmployeeManagement.Infrastructure\\Repositories\\EmployeeRepository.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAwDMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T12:36:24.664Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
               "Title": "IEmployeeService.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Api\\Interfaces\\IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Api\\Interfaces\\IEmployeeService.cs",
               "RelativeDocumentMoniker": "EmployeeManagement.Api\\Interfaces\\IEmployeeService.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Api\\Interfaces\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Api\\Interfaces\\IEmployeeService.cs",
               "RelativeToolTip": "EmployeeManagement.Api\\Interfaces\\IEmployeeService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -203,11 +226,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 10,
               "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Domain\\Entities\\Employee.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Domain\\Entities\\Employee.cs",
               "RelativeDocumentMoniker": "EmployeeManagement.Domain\\Entities\\Employee.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Domain\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Domain\\Entities\\Employee.cs",
               "RelativeToolTip": "EmployeeManagement.Domain\\Entities\\Employee.cs",
               "ViewState": "AgIAAAEAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

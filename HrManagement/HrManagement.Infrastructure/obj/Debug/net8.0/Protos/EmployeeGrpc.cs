@@ -49,6 +49,12 @@ namespace Shared.Protos {
     static readonly grpc::Marshaller<global::Shared.Protos.GetEmployeeRequest> __Marshaller_GetEmployeeRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Shared.Protos.GetEmployeeRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Shared.Protos.EmployeeResponse> __Marshaller_EmployeeResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Shared.Protos.EmployeeResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Shared.Protos.GetAllEmployeesRequest> __Marshaller_GetAllEmployeesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Shared.Protos.GetAllEmployeesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Shared.Protos.CreateEmployeeRequest> __Marshaller_CreateEmployeeRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Shared.Protos.CreateEmployeeRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Shared.Protos.CreateEmployeesResponse> __Marshaller_CreateEmployeesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Shared.Protos.CreateEmployeesResponse.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Shared.Protos.GetEmployeeRequest, global::Shared.Protos.EmployeeResponse> __Method_GetEmployeeById = new grpc::Method<global::Shared.Protos.GetEmployeeRequest, global::Shared.Protos.EmployeeResponse>(
@@ -57,6 +63,22 @@ namespace Shared.Protos {
         "GetEmployeeById",
         __Marshaller_GetEmployeeRequest,
         __Marshaller_EmployeeResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Shared.Protos.GetAllEmployeesRequest, global::Shared.Protos.EmployeeResponse> __Method_GetAllEmployees = new grpc::Method<global::Shared.Protos.GetAllEmployeesRequest, global::Shared.Protos.EmployeeResponse>(
+        grpc::MethodType.ServerStreaming,
+        __ServiceName,
+        "GetAllEmployees",
+        __Marshaller_GetAllEmployeesRequest,
+        __Marshaller_EmployeeResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Shared.Protos.CreateEmployeeRequest, global::Shared.Protos.CreateEmployeesResponse> __Method_CreateEmployees = new grpc::Method<global::Shared.Protos.CreateEmployeeRequest, global::Shared.Protos.CreateEmployeesResponse>(
+        grpc::MethodType.ClientStreaming,
+        __ServiceName,
+        "CreateEmployees",
+        __Marshaller_CreateEmployeeRequest,
+        __Marshaller_CreateEmployeesResponse);
 
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
@@ -110,6 +132,26 @@ namespace Shared.Protos {
       public virtual grpc::AsyncUnaryCall<global::Shared.Protos.EmployeeResponse> GetEmployeeByIdAsync(global::Shared.Protos.GetEmployeeRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_GetEmployeeById, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncServerStreamingCall<global::Shared.Protos.EmployeeResponse> GetAllEmployees(global::Shared.Protos.GetAllEmployeesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAllEmployees(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncServerStreamingCall<global::Shared.Protos.EmployeeResponse> GetAllEmployees(global::Shared.Protos.GetAllEmployeesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncServerStreamingCall(__Method_GetAllEmployees, null, options, request);
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncClientStreamingCall<global::Shared.Protos.CreateEmployeeRequest, global::Shared.Protos.CreateEmployeesResponse> CreateEmployees(grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateEmployees(new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncClientStreamingCall<global::Shared.Protos.CreateEmployeeRequest, global::Shared.Protos.CreateEmployeesResponse> CreateEmployees(grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncClientStreamingCall(__Method_CreateEmployees, null, options);
       }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]

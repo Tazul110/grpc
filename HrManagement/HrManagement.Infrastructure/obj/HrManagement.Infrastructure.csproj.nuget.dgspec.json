@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj": {}
+    "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj": {
+    "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj",
+        "projectUniqueName": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj",
         "projectName": "HrManagement.Application",
-        "projectPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj",
-        "packagesPath": "C:\\Users\\Tazul Islam\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\obj\\",
+        "projectPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj",
+        "packagesPath": "C:\\Users\\TechnoNext\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Tazul Islam\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\TechnoNext\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -32,8 +32,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Domain\\HrManagement.Domain.csproj": {
-                "projectPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Domain\\HrManagement.Domain.csproj"
+              "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Domain\\HrManagement.Domain.csproj": {
+                "projectPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Domain\\HrManagement.Domain.csproj"
               }
             }
           }
@@ -48,7 +48,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -69,24 +69,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200-preview.0.26103.119/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Domain\\HrManagement.Domain.csproj": {
+    "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Domain\\HrManagement.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Domain\\HrManagement.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Domain\\HrManagement.Domain.csproj",
         "projectName": "HrManagement.Domain",
-        "projectPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Domain\\HrManagement.Domain.csproj",
-        "packagesPath": "C:\\Users\\Tazul Islam\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Domain\\obj\\",
+        "projectPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Domain\\HrManagement.Domain.csproj",
+        "packagesPath": "C:\\Users\\TechnoNext\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Tazul Islam\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\TechnoNext\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -113,7 +113,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -134,24 +134,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200-preview.0.26103.119/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj": {
+    "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
         "projectName": "HrManagement.Infrastructure",
-        "projectPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\Tazul Islam\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\obj\\",
+        "projectPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\TechnoNext\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Tazul Islam\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\TechnoNext\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -166,8 +166,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj": {
-                "projectPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj"
+              "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj": {
+                "projectPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj"
               }
             }
           }
@@ -182,7 +182,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -219,7 +219,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200-preview.0.26103.119/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

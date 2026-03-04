@@ -4,14 +4,30 @@ option csharp_namespace = "Shared.Protos";
 
 service EmployeeProtoService {
   rpc GetEmployeeById (GetEmployeeRequest) returns (EmployeeResponse);
+  rpc GetAllEmployees (GetAllEmployeesRequest) returns (stream EmployeeResponse);
+  rpc CreateEmployees (stream CreateEmployeeRequest) returns (CreateEmployeesResponse);
 }
 
 message GetEmployeeRequest {
   int32 id = 1;
 }
 
+message GetAllEmployeesRequest {
+}
+
 message EmployeeResponse {
   int32 id = 1;
   string name = 2;
   string department = 3;
+}
+
+message CreateEmployeeRequest {
+  string name = 1;
+  string department = 2;
+}
+
+message CreateEmployeesResponse {
+  int32 created_count = 1;
+  string message = 2;
+  repeated int32 created_ids = 3;
 }

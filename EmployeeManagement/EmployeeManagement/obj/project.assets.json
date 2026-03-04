@@ -1279,23 +1279,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Tazul Islam\\.nuget\\packages\\": {},
+    "C:\\Users\\TechnoNext\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.Api.csproj",
+      "projectUniqueName": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.Api.csproj",
       "projectName": "EmployeeManagement.Api",
-      "projectPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.Api.csproj",
-      "packagesPath": "C:\\Users\\Tazul Islam\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement\\obj\\",
+      "projectPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.Api.csproj",
+      "packagesPath": "C:\\Users\\TechnoNext\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Tazul Islam\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\TechnoNext\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -1310,11 +1310,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Api\\EmployeeManagement.Application.csproj": {
-              "projectPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Api\\EmployeeManagement.Application.csproj"
+            "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Api\\EmployeeManagement.Application.csproj": {
+              "projectPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Api\\EmployeeManagement.Application.csproj"
             },
-            "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\EmployeeManagement\\EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj"
+            "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\EmployeeManagement\\EmployeeManagement.Infrastructure\\EmployeeManagement.Infrastructure.csproj"
             }
           }
         }
@@ -1329,7 +1329,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net8.0": {
@@ -1363,7 +1363,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200-preview.0.26103.119/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

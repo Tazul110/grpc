@@ -1,4 +1,5 @@
 ﻿using Grpc.Net.Client;
+using Grpc.Core;
 using HrManagement.Application.Interfaces;
 using Shared.Protos;
 
@@ -24,6 +25,72 @@ public class EmployeeGrpcClient : IEmployeeGrpcClient
         catch
         {
             return "Unknown Employee";
+        }
+    }
+
+    public async Task<List<EmployeeDto>> GetAllEmployeesAsync()
+    {
+        try
+        {
+            var employees = new List<EmployeeDto>();
+            var call = _client.GetAllEmployees(new GetAllEmployeesRequest());
+
+            while (await call.ResponseStream.MoveNext())
+            {
+                var employee = call.ResponseStream.Current;
+                employees.Add(new EmployeeDto
+                {
+                    Id = employee.Id,
+                    Name = employee.Name,
+                    Department = employee.Department
+                });
+            }
+
+            return employees;
+        }
+        catch
+        {
+            return new List<EmployeeDto>();
+        }
+    }
+
+    public async Task<CreateEmployeesResultDto> CreateEmployeesAsync(List<EmployeeDto> employees)
+    {
+        try
+        {
+            var call = _client.CreateEmployees();
+
+            // Send all employees to the server via client streaming
+            foreach (var employee in employees)
+            {
+                await call.RequestStream.WriteAsync(new CreateEmployeeRequest
+                {
+                    Name = employee.Name,
+                    Department = employee.Department
+                });
+            }
+
+            // Signal completion of streaming
+            await call.RequestStream.CompleteAsync();
+
+            // Get the response
+            var response = await call;
+
+            return new CreateEmployeesResultDto
+            {
+                CreatedCount = response.CreatedCount,
+                Message = response.Message,
+                CreatedIds = response.CreatedIds.ToList()
+            };
+        }
+        catch (Exception ex)
+        {
+            return new CreateEmployeesResultDto
+            {
+                CreatedCount = 0,
+                Message = $"Error creating employees: {ex.Message}",
+                CreatedIds = new List<int>()
+            };
         }
     }
 }

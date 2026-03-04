@@ -1,69 +1,65 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\",
+  "WorkspaceRootPath": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|solutionrelative:hrmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement.infrastructure\\repositories\\leaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|solutionrelative:hrmanagement.infrastructure\\repositories\\leaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement\\grpcservices\\leavegrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|solutionrelative:hrmanagement\\grpcservices\\leavegrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement.infrastructure\\externalservices\\employeegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|solutionrelative:hrmanagement.infrastructure\\externalservices\\employeegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|solutionrelative:hrmanagement\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement.application\\interfaces\\ileaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement.infrastructure\\externalservices\\employeegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|solutionrelative:hrmanagement.infrastructure\\externalservices\\employeegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement.infrastructure\\protos\\employee.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|solutionrelative:hrmanagement.infrastructure\\protos\\employee.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement.infrastructure\\repositories\\leaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|solutionrelative:hrmanagement.infrastructure\\repositories\\leaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement.application\\interfaces\\iemployeegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|solutionrelative:hrmanagement.application\\interfaces\\iemployeegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement.application\\interfaces\\ileaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|solutionrelative:hrmanagement.application\\interfaces\\ileaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9BFFB17C-4F1C-BD35-3F24-DD7EC0121E64}|HrManagement.Domain\\HrManagement.Domain.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement.domain\\entities\\leave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9BFFB17C-4F1C-BD35-3F24-DD7EC0121E64}|HrManagement.Domain\\HrManagement.Domain.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement.domain\\entities\\leave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9BFFB17C-4F1C-BD35-3F24-DD7EC0121E64}|HrManagement.Domain\\HrManagement.Domain.csproj|solutionrelative:hrmanagement.domain\\entities\\leave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement\\hrmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|solutionrelative:hrmanagement\\hrmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|solutionrelative:hrmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement\\protos\\leave.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|solutionrelative:hrmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement\\protos\\leave.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
       "RelativeMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|solutionrelative:hrmanagement\\protos\\leave.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement.infrastructure\\hrmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement\\grpcservices\\leavegrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|solutionrelative:hrmanagement\\grpcservices\\leavegrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement\\hrmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A3119F2F-A55A-37AC-99D6-53CD9247C7A2}|HrManagement\\HrManagement.csproj|solutionrelative:hrmanagement\\hrmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement.infrastructure\\hrmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|solutionrelative:hrmanagement.infrastructure\\hrmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement.application\\hrmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|c:\\users\\technonext\\desktop\\grpc2\\grpc\\hrmanagement\\hrmanagement.application\\hrmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|solutionrelative:hrmanagement.application\\hrmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\10.0.103\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement.application\\interfaces\\iemployeegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|solutionrelative:hrmanagement.application\\interfaces\\iemployeegrpcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DFF9399C-4D02-59DB-4C0B-F1A5E241D8E0}|HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj|solutionrelative:hrmanagement.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9BFFB17C-4F1C-BD35-3F24-DD7EC0121E64}|HrManagement.Domain\\HrManagement.Domain.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9BFFB17C-4F1C-BD35-3F24-DD7EC0121E64}|HrManagement.Domain\\HrManagement.Domain.csproj|solutionrelative:hrmanagement.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|c:\\users\\tazul islam\\desktop\\new folder (2)\\hrmanagement\\hrmanagement.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5914E964-4C68-B35F-D8BC-F15C46B35E76}|HrManagement.Application\\HrManagement.Application.csproj|solutionrelative:hrmanagement.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -73,215 +69,236 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 15,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "LeaveGrpcService.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement\\GrpcServices\\LeaveGrpcService.cs",
-              "RelativeDocumentMoniker": "HrManagement\\GrpcServices\\LeaveGrpcService.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement\\GrpcServices\\LeaveGrpcService.cs",
-              "RelativeToolTip": "HrManagement\\GrpcServices\\LeaveGrpcService.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAqwBAAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "IEmployeeGrpcClient.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\Interfaces\\IEmployeeGrpcClient.cs",
+              "RelativeDocumentMoniker": "HrManagement.Application\\Interfaces\\IEmployeeGrpcClient.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\Interfaces\\IEmployeeGrpcClient.cs",
+              "RelativeToolTip": "HrManagement.Application\\Interfaces\\IEmployeeGrpcClient.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADgvwkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T15:25:01.231Z",
+              "WhenOpened": "2026-03-02T13:38:51.779Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "EmployeeGrpcClient.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\ExternalServices\\EmployeeGrpcClient.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\ExternalServices\\EmployeeGrpcClient.cs",
               "RelativeDocumentMoniker": "HrManagement.Infrastructure\\ExternalServices\\EmployeeGrpcClient.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\ExternalServices\\EmployeeGrpcClient.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\ExternalServices\\EmployeeGrpcClient.cs",
               "RelativeToolTip": "HrManagement.Infrastructure\\ExternalServices\\EmployeeGrpcClient.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwFwAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-02T13:36:27.612Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement\\Program.cs",
-              "RelativeDocumentMoniker": "HrManagement\\Program.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement\\Program.cs*",
-              "RelativeToolTip": "HrManagement\\Program.cs*",
-              "ViewState": "AgIAABEAAAAAAAAAAAAuwCMAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T12:47:03.431Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ILeaveService.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\Interfaces\\ILeaveService.cs",
-              "RelativeDocumentMoniker": "HrManagement.Application\\Interfaces\\ILeaveService.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\Interfaces\\ILeaveService.cs",
-              "RelativeToolTip": "HrManagement.Application\\Interfaces\\ILeaveService.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAawBAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T12:44:11.4Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "LeaveRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\Repositories\\LeaveRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\Repositories\\LeaveRepository.cs",
               "RelativeDocumentMoniker": "HrManagement.Infrastructure\\Repositories\\LeaveRepository.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\Repositories\\LeaveRepository.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\Repositories\\LeaveRepository.cs",
               "RelativeToolTip": "HrManagement.Infrastructure\\Repositories\\LeaveRepository.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAtwC8AAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCcAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-02T12:45:25.175Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
+              "Title": "Leave.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Domain\\Entities\\Leave.cs",
+              "RelativeDocumentMoniker": "HrManagement.Domain\\Entities\\Leave.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Domain\\Entities\\Leave.cs",
+              "RelativeToolTip": "HrManagement.Domain\\Entities\\Leave.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:43:28.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "LeaveController.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement\\Controllers\\LeaveController.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\Controllers\\LeaveController.cs",
               "RelativeDocumentMoniker": "HrManagement\\Controllers\\LeaveController.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement\\Controllers\\LeaveController.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\Controllers\\LeaveController.cs",
               "RelativeToolTip": "HrManagement\\Controllers\\LeaveController.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAqwDcAAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAiwEAAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-02T12:46:21.317Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "HrManagement.csproj",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement\\HrManagement.csproj",
-              "RelativeDocumentMoniker": "HrManagement\\HrManagement.csproj",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement\\HrManagement.csproj",
-              "RelativeToolTip": "HrManagement\\HrManagement.csproj",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAgwBIAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-02T13:39:32.153Z",
+              "DocumentIndex": 2,
+              "Title": "employee.proto",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\Protos\\employee.proto",
+              "RelativeDocumentMoniker": "HrManagement.Infrastructure\\Protos\\employee.proto",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\Protos\\employee.proto",
+              "RelativeToolTip": "HrManagement.Infrastructure\\Protos\\employee.proto",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-03-04T04:37:12.853Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Leave.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Domain\\Entities\\Leave.cs",
-              "RelativeDocumentMoniker": "HrManagement.Domain\\Entities\\Leave.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Domain\\Entities\\Leave.cs",
-              "RelativeToolTip": "HrManagement.Domain\\Entities\\Leave.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAuwAgAAAAWAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "ILeaveService.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\Interfaces\\ILeaveService.cs",
+              "RelativeDocumentMoniker": "HrManagement.Application\\Interfaces\\ILeaveService.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\Interfaces\\ILeaveService.cs",
+              "RelativeToolTip": "HrManagement.Application\\Interfaces\\ILeaveService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAawBAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T12:43:28.145Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-02T12:44:11.4Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "HrManagement.Application",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj",
-              "RelativeDocumentMoniker": "HrManagement.Application\\HrManagement.Application.csproj",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj",
-              "RelativeToolTip": "HrManagement.Application\\HrManagement.Application.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-02T13:47:56.211Z",
-              "EditorCaption": ""
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\Program.cs",
+              "RelativeDocumentMoniker": "HrManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\Program.cs",
+              "RelativeToolTip": "HrManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:47:03.431Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "leave.proto",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement\\Protos\\leave.proto",
-              "RelativeDocumentMoniker": "HrManagement\\Protos\\leave.proto",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement\\Protos\\leave.proto",
-              "RelativeToolTip": "HrManagement\\Protos\\leave.proto",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
-              "WhenOpened": "2026-03-02T15:07:35.932Z",
-              "EditorCaption": ""
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "HrManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\appsettings.json",
+              "RelativeToolTip": "HrManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T16:42:54.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LeaveGrpcService.cs",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\GrpcServices\\LeaveGrpcService.cs",
+              "RelativeDocumentMoniker": "HrManagement\\GrpcServices\\LeaveGrpcService.cs",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\GrpcServices\\LeaveGrpcService.cs",
+              "RelativeToolTip": "HrManagement\\GrpcServices\\LeaveGrpcService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T15:25:01.231Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "HrManagement.Infrastructure.csproj",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
-              "RelativeDocumentMoniker": "HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
-              "RelativeToolTip": "HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAgwBkAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-02T13:39:20.589Z",
-              "EditorCaption": ""
+              "Title": "leave.proto",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\Protos\\leave.proto",
+              "RelativeDocumentMoniker": "HrManagement\\Protos\\leave.proto",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\Protos\\leave.proto",
+              "RelativeToolTip": "HrManagement\\Protos\\leave.proto",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-03-02T15:07:35.932Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
-              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.103\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.103\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
-              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\10.0.103\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.103\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
-              "ViewState": "AgIAACwAAAAAAAAAAAApwDUAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2026-03-02T13:41:19.536Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "IEmployeeGrpcClient.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\Interfaces\\IEmployeeGrpcClient.cs",
-              "RelativeDocumentMoniker": "HrManagement.Application\\Interfaces\\IEmployeeGrpcClient.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\Interfaces\\IEmployeeGrpcClient.cs",
-              "RelativeToolTip": "HrManagement.Application\\Interfaces\\IEmployeeGrpcClient.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T13:38:51.779Z"
+              "Title": "HrManagement.csproj",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\HrManagement.csproj",
+              "RelativeDocumentMoniker": "HrManagement\\HrManagement.csproj",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement\\HrManagement.csproj",
+              "RelativeToolTip": "HrManagement\\HrManagement.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwBIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T13:39:32.153Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\Class1.cs",
-              "RelativeDocumentMoniker": "HrManagement.Infrastructure\\Class1.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Infrastructure\\Class1.cs",
-              "RelativeToolTip": "HrManagement.Infrastructure\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T12:42:40.157Z"
+              "Title": "HrManagement.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj",
+              "RelativeDocumentMoniker": "HrManagement.Application\\HrManagement.Application.csproj",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Application\\HrManagement.Application.csproj",
+              "RelativeToolTip": "HrManagement.Application\\HrManagement.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T13:47:56.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HrManagement.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\TechnoNext\\Desktop\\grpc2\\grpc\\HrManagement\\HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
+              "RelativeToolTip": "HrManagement.Infrastructure\\HrManagement.Infrastructure.csproj",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwBkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T13:39:20.589Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Domain\\Class1.cs",
-              "RelativeDocumentMoniker": "HrManagement.Domain\\Class1.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Domain\\Class1.cs",
-              "RelativeToolTip": "HrManagement.Domain\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T12:42:21.471Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\Class1.cs",
-              "RelativeDocumentMoniker": "HrManagement.Application\\Class1.cs",
-              "ToolTip": "C:\\Users\\Tazul Islam\\Desktop\\New folder (2)\\HrManagement\\HrManagement.Application\\Class1.cs",
-              "RelativeToolTip": "HrManagement.Application\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T12:42:01.831Z"
+              "Title": "Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.103\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.103\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\10.0.103\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.103\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "ViewState": "AgIAACwAAAAAAAAAAAApwDUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-03-02T13:41:19.536Z"
             }
           ]
         }

@@ -13,3 +13,19 @@ C:\Users\Tazul Islam\Desktop\New folder (2)\HrManagement\HrManagement.Applicatio
 C:\Users\Tazul Islam\Desktop\New folder (2)\HrManagement\HrManagement.Application\obj\Debug\net8.0\refint\HrManagement.Application.dll
 C:\Users\Tazul Islam\Desktop\New folder (2)\HrManagement\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.pdb
 C:\Users\Tazul Islam\Desktop\New folder (2)\HrManagement\HrManagement.Application\obj\Debug\net8.0\ref\HrManagement.Application.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\bin\Debug\net8.0\HrManagement.Application.deps.json
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\bin\Debug\net8.0\HrManagement.Application.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\bin\Debug\net8.0\HrManagement.Application.pdb
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\bin\Debug\net8.0\HrManagement.Domain.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\bin\Debug\net8.0\HrManagement.Domain.pdb
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.csproj.AssemblyReference.cache
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.AssemblyInfoInputs.cache
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.AssemblyInfo.cs
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.sourcelink.json
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\HrManage.32A7B713.Up2Date
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\refint\HrManagement.Application.dll
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.pdb
+C:\Users\TechnoNext\Desktop\grpc2\grpc\HrManagement\HrManagement.Application\obj\Debug\net8.0\ref\HrManagement.Application.dll
